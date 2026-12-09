@@ -2,7 +2,8 @@ import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import Rootlayout from './components/layouts/Rootlayout'
 import Home from './components/pages/Home'
-import Product from './components/layouts/Product'
+import Product from './components/pages/Product'
+
 
 function App() {
 

@@ -26,7 +26,7 @@ const Banner = () => {
                 </p>
               </div>
               <div className="flex gap-x-3">
-                <div className="flex items-center gap-x-2 bg-black text-white px-3 py-2 rounded-2xl">
+                <div className="flex items-center gap-x-2 bg-black text-white px-3 py-2 rounded-2xl cursor-pointer">
                   <div className="">
                     <IoLogoGooglePlaystore className="text-4xl" />
                   </div>
@@ -35,7 +35,7 @@ const Banner = () => {
                     <h4>Google Play</h4>
                   </div>
                 </div>
-                <div className="flex items-center gap-x-2 bg-black text-white px-3 py-2 rounded-2xl">
+                <div className="flex items-center gap-x-2 bg-black text-white px-3 py-2 rounded-2xl cursor-pointer">
                   <div className="">
                     <FaApple className="text-4xl" />
                   </div>
